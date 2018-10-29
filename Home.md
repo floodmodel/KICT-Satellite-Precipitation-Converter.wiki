@@ -7,5 +7,5 @@ QGIS-GRM 플러그인을 사용하기 전에 아래의 사항을 미리 설치�
 
    ![](https://github.com/floodmodel/QGIS-GRM/blob/master/1.png)
 
-##1.2 mapwindow 설치
+## 1.2 mapwindow 설치
 1.  웹페이지에서(http://www.hermesys.co.kr/sra_kict/sw/Presetup/) mapwindow 설치
