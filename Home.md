@@ -9,3 +9,10 @@ QGIS-GRM 플러그인을 사용하기 전에 아래의 사항을 미리 설치�
 
 ## 1.2 mapwindow 설치
 1.  웹페이지에서(http://www.hermesys.co.kr/sra_kict/sw/Presetup/) mapwindow 설치
+
+## 1.3 QGIS GPM Plugin 설치
+
+## 1.4 QGIS GPM Plugin 기능 실행
+1. QGIS 프로그램을 실행 하여 상단 탭에 [플러그인→플러그인 관리 및 설치] 메뉴를 클릭
+ 
+   ![](https://github.com/floodmodel/QGIS-GRM/blob/master/3.png)
