@@ -12,7 +12,15 @@
 
 
 # 2. HDF5 to Convert
+ HDF5 포맷의 레이어를 TIFF 포맷으로 변환한다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/hdf5_convert_1.PNG)
+1. HDF_Convert 메뉴를 선택했을 때 Button [Select HDF5 files]를 클릭하여 HDF5 파일들을 선택하면 Layer List 목록에 선택한 파일들이 열거 됩니다.
+2. HDF5 내부 Path와  HDF5 내부 Name은 기본 값이 Grid , precipitationCal 로 되어있음. (변경 가능)
+3. Button [...] 을 클릭하여 선택한 레이어가 변환되었을 때 저장될 폴더 경로를 선택
+
+4. Layer List 목록의 레이어들이 Button [Apply]를 클릭하면 지정한 폴더 경로에 변환된 TIFF 파일이 생성된다.
+5. 변환이 완료된 파일의 목록은 CLIP 메뉴의 Layer list 에서 확인할 수 있다.
+   이때 _Convert로 끝마치는 file이 가로세로방향 오류를 조정한 최종본이다.
 
 # 3. Clip
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/clip_1.PNG)
