@@ -1,5 +1,5 @@
 # 1. Data Download
-### 지정한 날짜의 대량의 데이터 파일을 다운로드할 수 있는 BAT FILE을 바탕화면에 생성한다.
+ 지정한 날짜의 대량의 데이터 파일을 다운로드할 수 있는 BAT FILE을 바탕화면에 생성한다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/data_download_1.PNG)
 
 
