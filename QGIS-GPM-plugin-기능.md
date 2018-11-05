@@ -47,7 +47,7 @@
 ※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_User_Customize_1.PNG)
 
-![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ShapeFile_1.PNG)
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ShapFile_1.PNG)
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_ASC_1.PNG)
 
