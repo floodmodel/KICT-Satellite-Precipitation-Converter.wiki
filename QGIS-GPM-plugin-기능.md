@@ -60,7 +60,7 @@
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ASC_1.PNG)
 3) Select ASC File
 (1) Use Active Layer
-<span style="color:red"><b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b></span>
+<span style="color:red;"><b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b></span>
 
 
 (2) Use Files
