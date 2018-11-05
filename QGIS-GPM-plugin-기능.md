@@ -42,7 +42,20 @@
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Make_ASC_1.PNG)
 
 # 9. Satellite correction
-![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_1.PNG)
+ 위성자료와 지상자료를 사용해 보정처리 결과를 생성합니다.
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2.PNG)
+※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_User_Customize_1.PNG)
+
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ShapeFile_1.PNG)
+
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_ASC_1.PNG)
+
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
+
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_APPLY.PNG)
+
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_Apply_list_1.PNG)
 
 # 10. Make Image
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Make_image_1.PNG)
