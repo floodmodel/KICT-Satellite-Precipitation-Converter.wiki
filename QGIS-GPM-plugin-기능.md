@@ -46,6 +46,11 @@
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2.PNG)
 ※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_User_Customize_1.PNG)
+1) User Customize
+- Output Path : 보정 처리된 결과 파일을 저장할 폴더를 선택할 수 있습니다.
+- Decimal : SpinBox의 숫자를 조정하여 보정 처리 결과의 소수점 자리 표현을 지정할 수 있습니다.
+(ex. 1 = 소수점 첫째자리까지 표현)
+- Result load into canvas : CheckBox의 check 여부에 따라 결과 파일을 qgis map canvas 상에 바로 띄울 것인지 결정(기본 상태는 체크상태)
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ShapFile_1.PNG)
 
