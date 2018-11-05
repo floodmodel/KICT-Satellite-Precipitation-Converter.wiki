@@ -42,21 +42,20 @@
 ### 3) Select ASC File
 
 #### (1) Use Active Layer
-##### <b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
-##### <i>1.Reload 플러그인 설치 후. grm reload 2. 파일을 맵에 먼저 불러와야함.</i>
-#### - qgis map canvas 상에 올라와 있는 레이어 파일 목록을 불러옴
-
+<b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
+<i>1.Reload 플러그인 설치 후. grm reload 2. 파일을 맵에 먼저 불러와야함.</i>
+- qgis map canvas 상에 올라와 있는 레이어 파일 목록을 불러옴
 
 ### (2) Use Files
-#### - 보정처리할 ASC 파일 사용자 직접 선택
-#### - Button [...] 이 활성화 되며 파일을 선택할 수 있음.(N개 선택 가능)
+- 보정처리할 ASC 파일 사용자 직접 선택
+- Button [...] 이 활성화 되며 파일을 선택할 수 있음.(N개 선택 가능)
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
 ### 4) Convert File
-#### - Convert target : 변환할 CSV 파일 선택
-#### - Button [...] 클릭하여 변환하고자 하는 CSV 파일을 선택할 수 있음
-       (csv 파일은 다지점 csv입니다)
-#### - Button[Convert] 클릭 하면 아래 CSV 리스트 목록에 변환된 목록이 열거됨.
+- Convert target : 변환할 CSV 파일 선택
+- Button [...] 클릭하여 변환하고자 하는 CSV 파일을 선택할 수 있음(csv 파일은 다지점 csv입니다)
+ex) 
+- Button[Convert] 클릭 하면 아래 CSV 리스트 목록에 변환된 목록이 열거됨.
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_APPLY.PNG)
 ### 5) 위성 자료(ASC) 파일과 지상 자료(CSV) 가 준비가 되었을 때 버튼을 누르면 하단의 Apply List로 보정 처리가 된 파일이 열거가 됩니다.
