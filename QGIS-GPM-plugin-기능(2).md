@@ -11,7 +11,6 @@
  위성자료와 지상자료를 사용해 보정처리 결과를 생성합니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2.PNG)
 <b>※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.</b>
-<span style="color:red"><em>**※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.**</em></span>
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_User_Customize_1.PNG)
 ### 1) User Customize
