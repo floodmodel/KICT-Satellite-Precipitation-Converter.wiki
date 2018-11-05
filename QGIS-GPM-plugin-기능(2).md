@@ -52,8 +52,8 @@ __※ 참조되는 SHP 파일은 반드시 "PRJ" 파일을 가지고 있어야 �
 __(1) Use Active Layer__
 
 ※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.
- _1.Reload 플러그인 설치 후, GPM plugin reload _
- _2. 파일을 맵에 먼저 불러와야함._
+_1.Reload 플러그인 설치 후, GPM plugin reload_
+_2. 파일을 맵에 먼저 불러와야함._
 
 - qgis map canvas 상에 올라와 있는 레이어 파일 목록을 불러옴
 
@@ -63,7 +63,7 @@ __(2) Use Files__
 
 ### 4) Convert File
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
-__ Convert target __
+__Convert target__
 - Button [...] 클릭하여 다시점 csv 를 선택한다.
 ex) csv 파일은 다시점 csv
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_ex_1.PNG)
