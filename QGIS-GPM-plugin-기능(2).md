@@ -31,7 +31,7 @@
  위성자료와 지상자료를 사용해 보정처리 결과를 생성합니다.
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2.PNG)
-<b>※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.</b>
+__※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.__
 
 ### 1) User Customize
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_User_Customize_1.PNG)
@@ -44,25 +44,26 @@
 
 ### 2) Input Reference ShapeFile
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ShapFile_1.PNG)
-※ 참조되는 SHP 파일은 반드시 "PRJ" 파일을 가지고 있어야 합니다.
+__※ 참조되는 SHP 파일은 반드시 "PRJ" 파일을 가지고 있어야 합니다.__
 - Button[...]클릭하여 참조할 shape file을 선택
 
 ### 3) Select ASC File
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ASC_1.PNG)
-* (1) Use Active Layer
+__(1) Use Active Layer__
+
 ※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.
- 1.Reload 플러그인 설치 후, GPM plugin reload 
- 2. 파일을 맵에 먼저 불러와야함.
+ _1.Reload 플러그인 설치 후, GPM plugin reload _
+ _2. 파일을 맵에 먼저 불러와야함._
 
 - qgis map canvas 상에 올라와 있는 레이어 파일 목록을 불러옴
 
-* (2) Use Files
+__(2) Use Files__
 - 보정처리할 ASC 파일 사용자 직접 선택
 - Button [...] 이 활성화 되며 파일을 선택할 수 있음.(N개 선택 가능)
 
 ### 4) Convert File
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
-* Convert target 
+__ Convert target __
 - Button [...] 클릭하여 다시점 csv 를 선택한다.
 ex) csv 파일은 다시점 csv
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_ex_1.PNG)
