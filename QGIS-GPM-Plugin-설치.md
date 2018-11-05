@@ -16,3 +16,9 @@ QGIS-GRM 플러그인을 사용하기 전에 아래의 사항을 미리 설치�
 1. QGIS 프로그램을 실행 하여 상단 탭에 [플러그인→플러그인 관리 및 설치] 메뉴를 클릭
  
    ![](https://github.com/floodmodel/QGIS-GRM/blob/master/3.png)
+
+   ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Running1.5(1).PNG)
+* 상단 메뉴바에 [GPM] 아이콘이 추가됨을 확인
+   ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Running1.5(2).PNG)
+* 추가된 아이콘 [GPM]을 클릭하면 GPM Dialog 창이 나타난다.
+
