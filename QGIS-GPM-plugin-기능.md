@@ -21,6 +21,7 @@
 4. Layer List 목록의 레이어들이 Button [Apply]를 클릭하면 지정한 폴더 경로에 변환된 TIFF 파일이 생성된다.
 5. 변환이 완료된 파일의 목록은 CLIP 메뉴의 Layer list 에서 확인할 수 있다.
    이때 _Convert로 끝마치는 file이 가로세로방향 오류를 조정한 최종본이다.
+* 하단의 프로그레스 바로 진행률을 볼 수 있으나 프로그레스바가 정지하였다가 100%로 되는 경우가 있습니다.
 
 # 3. Clip
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/clip_1.PNG)
