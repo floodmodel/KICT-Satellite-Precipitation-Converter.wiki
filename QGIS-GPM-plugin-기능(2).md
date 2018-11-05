@@ -5,7 +5,7 @@
 ### 1. Point SHP
 #### - Button[...] 을 클릭하여 shape File을 선택
 #### - 참조할 Field의 이름을 FieldName text에 입력합니다. 
-(#### ※ Shape File의 Data Source Encoing은 UTF-8이 되어야 합니다.)
+##### (※ Shape File의 Data Source Encoing은 UTF-8이 되어야 합니다.)
 ### 2. Select TIFF
 ### 3. Output CSV
 
