@@ -1,8 +1,20 @@
 # 6. Make CSV
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Make_csv_1.PNG)
+#### ※ 참조하는 Shape File과 Tiff 파일의 좌표계가 같은 것을 가정으로 실행됩니다.
+
+### 1. Point SHP
+#### - Button[...] 을 클릭하여 shape File을 선택
+#### - 참조할 Field의 이름을 FieldName text에 입력합니다. 
+(#### ※ Shape File의 Data Source Encoing은 UTF-8이 되어야 합니다.)
+### 2. Select TIFF
+### 3. Output CSV
+
 
 # 7. Function
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Function_1.PNG)
+##### <b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
+##### <i>1.Reload 플러그인 설치 후. grm reload 2. 파일을 맵에 먼저 불러와야함.</i>
+
 
 # 8. Make ASC
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Make_ASC_1.PNG)
@@ -30,7 +42,7 @@
 ### 3) Select ASC File
 
 #### (1) Use Active Layer
-####<b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
+##### <b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
 ##### <i>1.Reload 플러그인 설치 후. grm reload 2. 파일을 맵에 먼저 불러와야함.</i>
 #### - qgis map canvas 상에 올라와 있는 레이어 파일 목록을 불러옴
 
