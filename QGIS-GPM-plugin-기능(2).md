@@ -49,11 +49,11 @@ __※ 참조되는 SHP 파일은 반드시 "PRJ" 파일을 가지고 있어야 �
 
 ### 3) Select ASC File
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ASC_1.PNG)
-__(1) Use Active Layer__
 
+__(1) Use Active Layer__
 ※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.
-_1.Reload 플러그인 설치 후, GPM plugin reload_
-_2. 파일을 맵에 먼저 불러와야함._
+1.Reload 플러그인 설치 후, GPM plugin reload
+2.파일을 맵에 먼저 불러와야함.
 
 - qgis map canvas 상에 올라와 있는 레이어 파일 목록을 불러옴
 
