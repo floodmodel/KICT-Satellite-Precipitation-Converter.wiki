@@ -12,8 +12,9 @@
 
 # 7. Function
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Function_1.PNG)
-##### <b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
-##### <i>1.Reload 플러그인 설치 후. grm reload 2. 파일을 맵에 먼저 불러와야함.</i>
+<b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
+<em>1.Reload 플러그인 설치 후. GPM plugin reload 
+2. 파일을 맵에 먼저 불러와야함.</em>
 
 
 # 8. Make ASC
@@ -35,23 +36,24 @@
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ShapFile_1.PNG)
 ### 2) Input Reference ShapeFile
-#### <b>※ 참조되는 SHP 파일은 반드시 PRJ 파일을 가지고 있어야 합니다.</b>
-#### - Button[...]클릭하여 참조할 shape file을 선택       
+<b>※ 참조되는 SHP 파일은 반드시 PRJ 파일을 가지고 있어야 합니다.</b>
+- Button[...]클릭하여 참조할 shape file을 선택       
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ASC_1.PNG)
 ### 3) Select ASC File
 
 #### (1) Use Active Layer
-<b>※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.</b>
-<i>1.Reload 플러그인 설치 후. grm reload 2. 파일을 맵에 먼저 불러와야함.</i>
+※ ASC파일을 QGIS map canvas에 load 시키고 플러그인을 Reload 후 사용해야 함.
+<em>1.Reload 플러그인 설치 후. GPM plugin reload 
+2. 파일을 맵에 먼저 불러와야함.</em>
 - qgis map canvas 상에 올라와 있는 레이어 파일 목록을 불러옴
 
 ### (2) Use Files
 - 보정처리할 ASC 파일 사용자 직접 선택
 - Button [...] 이 활성화 되며 파일을 선택할 수 있음.(N개 선택 가능)
 
-![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
 ### 4) Convert File
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
 - Convert target : 변환할 CSV 파일 선택
 - Button [...] 클릭하여 변환하고자 하는 CSV 파일을 선택할 수 있음
 ex) csv 파일은 다지점 csv
