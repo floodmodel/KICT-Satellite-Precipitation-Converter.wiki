@@ -53,12 +53,17 @@
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
 ### 4) Convert File
 - Convert target : 변환할 CSV 파일 선택
-- Button [...] 클릭하여 변환하고자 하는 CSV 파일을 선택할 수 있음(csv 파일은 다지점 csv입니다)
-ex) 
-- Button[Convert] 클릭 하면 아래 CSV 리스트 목록에 변환된 목록이 열거됨.
+- Button [...] 클릭하여 변환하고자 하는 CSV 파일을 선택할 수 있음
+ex) csv 파일은 다지점 csv
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_ex_1.PNG)
 
+- Button[Convert] 클릭 하면 convert 완료 메시지가 뜨고 아래 CSV 리스트 목록에 변환된 목록이 열거됩니다.
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_convertMsg.PNG)
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_convertList.PNG)
+
+### 5) Apply (보정 처리 실행)
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_APPLY.PNG)
-### 5) 위성 자료(ASC) 파일과 지상 자료(CSV) 가 준비가 되었을 때 버튼을 누르면 하단의 Apply List로 보정 처리가 된 파일이 열거가 됩니다.
+ 위성 자료(ASC) 파일과 지상 자료(CSV) 가 준비가 되었을 때 버튼을 누르면 하단의 Apply List로 보정 처리가 된 파일이 열거가 됩니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_Apply_list_1.PNG)
 
 # 10. Make Image
