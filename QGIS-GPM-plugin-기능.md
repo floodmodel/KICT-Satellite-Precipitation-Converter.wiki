@@ -49,13 +49,13 @@
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ShapFile_1.PNG)
 
-![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_ASC_1.PNG)
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_ASC_1.PNG)
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
 
-![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_APPLY.PNG)
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_APPLY.PNG)
 
-![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_Apply_list_1.PNG)
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_Apply_list_1.PNG)
 
 # 10. Make Image
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Make_image_1.PNG)
