@@ -11,6 +11,7 @@
  위성자료와 지상자료를 사용해 보정처리 결과를 생성합니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2.PNG)
 <b>※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.</b>
+<span style="color:red">*※ 파일 경로에 한글이 들어갈 경우 오류가 발생할 수 있습니다.*</span>
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_User_Customize_1.PNG)
 ### 1) User Customize
@@ -47,7 +48,7 @@
 #### - Button[Convert] 클릭 하면 아래 CSV 리스트 목록에 변환된 목록이 열거됨.
 
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_APPLY.PNG)
-### 5) 위성 자료(ASC) 파일과 지상 자료(CSV) 가 준비가 되었을 떼 버튼을 누르면 하단의 Apply List로 보정 처리가 된 파일이 열거가 됩니다.
+### 5) 위성 자료(ASC) 파일과 지상 자료(CSV) 가 준비가 되었을 때 버튼을 누르면 하단의 Apply List로 보정 처리가 된 파일이 열거가 됩니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_Apply_list_1.PNG)
 
 # 10. Make Image
