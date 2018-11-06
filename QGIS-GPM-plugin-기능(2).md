@@ -63,18 +63,29 @@ __(2) Use Files__
 
 ### 4) Convert File
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_2_CSV_1.PNG)
-__Convert target__
+**Convert target**
 - Button [...] 클릭하여 다시점 csv 를 선택한다.
-ex) csv 파일은 다시점 csv
+ex) csv 파일은 다시점 csv 파일
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_ex_1.PNG)
+filename,위치1,위치2,위치3
+파일명,value1,value2,value3
+
 - Button[Convert] 클릭 하면 convert 완료 메시지가 뜨고 아래 CSV 리스트 목록에 변환된 목록이 열거됩니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_convertMsg.PNG)
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_convertList.PNG)
+원본 다시점 csv 파일의 경로에 단시점 csv 파일이 생성됩니다.
+파일명은 다시점csv파일의 filename의 열에 있는 값이 됩니다.
+ex) 변환된 단시점 csv 파일
+x좌표, y좌표, value 로 변환됩니다.
+
 
 ### 5) Apply (보정 처리 실행)
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_APPLY.PNG)
 - 위성 자료(ASC) 파일과 지상 자료(CSV) 가 준비가 되었을 때 화살표 버튼을 누르면 하단의 Apply List로 보정 처리가 된 파일이 열거가 됩니다.
 ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_Apply_list_1.PNG)
+보정처리 시,
+보정 결과 파일의 파일명은 Base파일 + _satellite_correction.asc 입니다.
+보정 파일에 대한 PNG파일(이미지)도 같이 생성됩니다.
 
 ***
 
