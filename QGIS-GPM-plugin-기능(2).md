@@ -76,6 +76,7 @@ filename,위치1,위치2,위치3
 원본 다시점 csv 파일의 경로에 단시점 csv 파일이 생성됩니다.
 파일명은 다시점csv파일의 filename의 열에 있는 값이 됩니다.
 ex) 변환된 단시점 csv 파일
+![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Satellite_correction_csv_convert_ex_1.PNG)
 x좌표, y좌표, value 로 변환됩니다.
 
 
