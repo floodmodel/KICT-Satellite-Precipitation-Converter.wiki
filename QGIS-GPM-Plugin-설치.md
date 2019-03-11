@@ -1,4 +1,4 @@
-# 1. QGIS-GRM 환경 설정
+<!--# 1. QGIS-GRM 환경 설정
 QGIS-GRM 플러그인을 사용하기 전에 아래의 사항을 미리 설치해야 한다. QGIS 2.18을 사용 시에는 파일경로와 파일명은 모두 영문 또는 숫자를 사용하여야 한다. OS 운영체제 기준은 Windows10을 기준으로 한다.
 (Windows 10, 64 bit OS에서 64bit QGIS 2.18.xx 버전 설치를 권장함.)
 
@@ -21,4 +21,4 @@ QGIS-GRM 플러그인을 사용하기 전에 아래의 사항을 미리 설치�
 * 상단 메뉴바에 [GPM] 아이콘이 추가됨을 확인
    ![](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/Running1.5(2).PNG)
 * 추가된 아이콘 [GPM]을 클릭하면 GPM Dialog 창이 나타난다.
-
+--!>
