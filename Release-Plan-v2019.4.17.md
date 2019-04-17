@@ -13,6 +13,6 @@
 * "Latest release" 라고 LABEL이 표기됨
 * release name 체계: (예시)GPM-v0.0.25
 
-
+![sample](https://github.com/floodmodel/repository/blob/master/GPM_plugins/png/release_plan_sample.png)
 
 
