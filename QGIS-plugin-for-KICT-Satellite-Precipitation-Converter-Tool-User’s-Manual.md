@@ -1,2 +1,2 @@
-### [QGIS plugin for KICT Satellite Precipitation Converter Tool User’s Manual](https://docs.google.com/document/d/14TujvAD0QHjWYAgVqsuCWkmGj-fx3l4REklFWOdeQS8/edit)
+### [QGIS plugin for KICT Satellite Precipitation Converter Tool User’s Manual](https://docs.google.com/document/d/1XoYSTFcc1VmChpNqbGyRgM2EV4tDWSzYwwfeYR_A1Cs/edit)
 ![GPM MANUAL](https://github.com/floodmodel/GPM/blob/master/gpm_manual_front.png)
